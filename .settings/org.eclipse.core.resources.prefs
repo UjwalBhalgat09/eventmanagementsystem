@@ -1,0 +1,8 @@
+eclipse.preferences.version=1
+encoding//src/com/dao/StudentDAO.java=UTF-8
+encoding//src/com/servlet/DeleteEventServlet.java=UTF-8
+encoding//src/com/servlet/LoginServlet.java=UTF-8
+encoding//src/com/servlet/ParticipantRegistration.java=UTF-8
+encoding//src/com/servlet/ProfileServlet.java=UTF-8
+encoding//src/com/servlet/RegisterServlet.java=UTF-8
+encoding//src/com/servlet/SendMailUsingAuthentication.java=UTF-8
